@@ -14,3 +14,4 @@ langchain-chroma
 faiss-cpu
 langchain_core 
 streamlit
+langchain_community
