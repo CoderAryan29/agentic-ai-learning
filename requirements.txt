@@ -12,3 +12,4 @@ langchain-huggingface
 sentence-transformers
 langchain-chroma 
 faiss-cpu
+langchain_core 
