@@ -16,3 +16,7 @@ langchain_core
 streamlit
 langchain_community
 langchain_groq
+fastapi
+langserve
+uvicorn
+sse_starlette
