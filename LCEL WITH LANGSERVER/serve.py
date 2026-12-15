@@ -12,7 +12,7 @@ groq_api_key=os.getenv("groq_api_key")
 model=ChatGroq(model="openai/gpt-oss-120b",groq_api_key=groq_api_key)
 
 
-'''Create PROMPT TEMPLATE'''
+'''Create PROMPTTEMPLATE'''
 generic_template="Transalte the following data into {language}:"
 
 prompt=ChatPromptTemplate.from_messages(
