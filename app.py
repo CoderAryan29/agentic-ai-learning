@@ -32,7 +32,7 @@ llm = ChatOllama(
     temperature=0.7
 )
 
-# Output parse
+# Output parseR
 output_parser = StrOutputParser()
 
 # Create LangChain chain
